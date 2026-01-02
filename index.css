@@ -1,0 +1,91 @@
+body {
+     font-family: 'Manrope' sans-serif;
+     width: 100%;
+     background: #F5F5F5;
+}
+
+h1 {
+     font-size: 60px;
+     color: #121212;
+     font-weight: 400;
+     line-height: 60px;
+     text-align: left;  /* выравнивание текста */
+     margin-bottom: 30px;
+}
+
+p {
+     font-size: 20px; /* размер шрифта */
+     font-weight: 400;
+     line-height: 27px;
+     color: #FFFFFF;
+}
+
+h2 {
+     font-weight: 400; /* жирность шрифта */
+     font-size: 18px;
+     line-height: 24.59px; /* отступ строки */
+     color: #121212;
+     margin-top: 139.83px;
+     margin-bottom: 30px;
+}
+
+.p2 {
+     font-weight: 400;
+     font-size: 45px;
+     line-height: 61.47px;
+     color: #121212;
+     margin-bottom: 30px;
+}
+
+/* Контейнер мебели - img */
+.furniture {
+     width: 1150px;
+     height: 500px;
+
+     background-image: url('furniture.png'); /* Ссылка на картинку*/
+     background-repeat: no-repeat; /* будет ли повторяться фоновое изображение. No-repeat - не повторять */
+     background-size: contain; /* для отображения всей картинки */
+
+     margin-top: 30px; /* Отступ картинки сверху*/
+}
+
+/* Контейнер текста на картинке*/
+.furniture-text p {
+     padding-top: 379px;
+     padding-bottom: 40px;
+     padding-left: 40px;
+}
+
+.btn {
+     display: block;
+     text-decoration: none;
+     border-radius: 5px;
+
+     font-weight: 400;
+     font-size: 20px;
+
+     width: 255px;
+     height: 67px;
+     line-height: 67px;
+
+     color: #fff;
+
+     background-color: #AD1818;
+     text-align: center;
+}
+
+.btn:hover {
+     color: white;
+     background-color: #AD1818;
+}
+
+.container {
+     margin: 0px auto;
+     background-color: #FFFFFF;
+     width: 1150px;
+     height: 650px;
+}
+
+.container h1 {
+     margin-top: 138px; /* отступ */
+}
